@@ -13,6 +13,8 @@ A PDF with editable form fields opens in **Fill** mode (you can change this with
 
 ## The Form Fields panel
 
+![The Form Fields panel: changed values first, then required fields, then by page](images/fill-form.png)
+
 The sidebar's **Form Fields** panel lists every field with its value, grouped as:
 
 1. **Changed** — values you changed and have not saved yet;
